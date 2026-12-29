@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Arwa Mosad 👋
 
-<!--
-**arwamosad/arwamosad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Network & Cyber Security Technology Student at SUTech.
 
-Here are some ideas to get you started:
+## About Me
+- Interested in technology and cybersecurity.
+- Building my technical knowledge and practical skills.
+- Always eager to learn and explore new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- B.Sc. in Network & Cyber Security Technology
+- Elsewedy University of Technology (SUTech)
+
+## Connect with Me
+- LinkedIn: https://linkedin.com/in/arwa-mosad-9121a9299
+- GitHub: https://github.com/arwamosad
+
