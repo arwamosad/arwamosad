@@ -14,7 +14,8 @@
 
 ### 1. RavenSEC – Graduation Project
 - **Status:** In Progress
-- Working on the Digital Forensics component as part of the graduation project.
+- **Role:** Digital Forensics Developer
+- Responsible for implementing the Digital Forensics component as part of the graduation project.
 
 ### 2. SOC-ATP – AI SOC Alert Triage and Prioritization
 - **Status:** Completed
@@ -22,8 +23,8 @@
 
 ### 3. SecureShop – Software Security Project
 - **Status:** Completed
+- **Role:** Red Team Member
 - Participated in Red Team security testing, identifying and analyzing web application security vulnerabilities, with a focus on authentication and application logic flaws.
-
 ## Connect with Me
 - LinkedIn: https://linkedin.com/in/arwa-mosad-9121a9299
 - GitHub: https://github.com/arwamosad
