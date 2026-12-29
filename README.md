@@ -10,6 +10,19 @@
 ## Education
 - B.Sc. in Network & Cyber Security Technology
 - Elsewedy University of Technology (SUTech)
+- ## Featured Projects
+
+### 1. RavenSEC – Graduation Project
+- **Status:** In Progress
+- Working on the Digital Forensics component as part of the graduation project.
+
+### 2. SOC-ATP – AI SOC Alert Triage and Prioritization
+- **Status:** Completed
+- AI-powered system for analyzing, classifying, and prioritizing SOC security alerts using Machine Learning.
+
+### 3. SecureShop – Software Security Project
+- **Status:** Completed
+- Participated in Red Team security testing, identifying and analyzing web application security vulnerabilities, with a focus on authentication and application logic flaws.
 
 ## Connect with Me
 - LinkedIn: https://linkedin.com/in/arwa-mosad-9121a9299
